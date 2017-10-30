@@ -1,4 +1,16 @@
 # Next Meeting Nov 12, 2017
+## Attendees
+* Keegan
+* Zack
+* Jason
+
 ## Keegan Sutherland
 * LinkedU: user table & header/footer (T)
 * Sign In/Sign Up (Next Meeting)
+## Jason McIntire
+### Done in meeting
+* Assigned Use Cases
+* Downloaded GitHub Desktop and cloned LinkedU repository
+* Created jkmz_LinkedU database
+### To do
+* Grant access to other it368f7## accounts (M)
