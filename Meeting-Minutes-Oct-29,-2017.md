@@ -5,7 +5,7 @@
 * Jason
 
 ## Keegan Sutherland
-* LinkedU: user table & header/footer (T)
+* LinkedU: user table SQL & header/footer (T)
 * Sign In/Sign Up (Next Meeting)
 ## Jason McIntire
 ## Jason
