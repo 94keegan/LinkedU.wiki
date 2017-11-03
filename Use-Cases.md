@@ -5,6 +5,7 @@
 * Retrieve lost password (must send an email to reset password, etc.)
 * Send SMS (in addition to email, if one chooses to have this option)
 * Bootstrap theme
+* Contact page
 
 ### Zack Allison
 * Schedule Appointment (with Email confirmation)
