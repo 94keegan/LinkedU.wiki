@@ -1,4 +1,3 @@
-Welcome to the LinkedU wiki!
 Feel free to edit this.  
 CREATE TABLE Users (  
 	UserID IDENTITY(1,1),  
