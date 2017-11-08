@@ -6,6 +6,7 @@
 * Send SMS (in addition to email, if one chooses to have this option)
 * Bootstrap theme
 * Contact page
+* Edit User
 
 ### Zack Allison
 * Schedule Appointment (with Email confirmation)
