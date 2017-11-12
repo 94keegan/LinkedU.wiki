@@ -12,7 +12,7 @@
 * Schedule Appointment (with Email confirmation)
 * Request for More Information (from a student/university)
 * Highlight (Special Showcase) University 
-* Mark universities for showcase <== Admin only
+* Mark universities for showcase <== Admin only  
 *Payment Method
 
 ### Jason McIntire
