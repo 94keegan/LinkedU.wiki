@@ -12,14 +12,14 @@
 * Request for More Information (from a student/university)
 * Highlight (Special Showcase) University 
 * Mark universities for showcase <== Admin only  
-*Payment Method
+* Payment Method
 
 ### Jason McIntire
 * Search for Students
-* Search for Universities
-* Apply for Admission (which may necessitate special, additional info from students depending on the target universities)
+* Search for Universities, apply for admission, and promote to student
+* Create student and university profiles
 * Upload Materials (including image(s) and video(s)) 
-* Show Map of Posting (via Web services (e.g., Google Maps))
+* Show Map of universities (via Web services (e.g., Google Maps))
 
 ### Mitch Martin
 * View Detailed Posting (of a student/university)
