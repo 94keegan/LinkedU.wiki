@@ -17,4 +17,4 @@
 * 
 ### Done in meeting
 * Showed off current progress on use cases
-### To do
+* Assign use cases to be completed by next meeting
