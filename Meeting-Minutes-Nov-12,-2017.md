@@ -5,9 +5,16 @@
 * Jason
 
 ## Keegan Sutherland
+* Sign-Up change names fields to university name when type is university
+* Contact page
+* Password reset
+* Fix footer
 ## Jason McIntire
-## Jason
-## Mitch
+* 
+## Zack Allison
+* 
+## Mitch Martin
+* 
 ### Done in meeting
-
+* Showed off current progress on use cases
 ### To do
