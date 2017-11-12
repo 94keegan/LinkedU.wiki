@@ -13,7 +13,11 @@
 ## Jason McIntire
 * Creating student/university profiles as part of apply for admission use case
 ## Zack Allison
-* 
+* Create a way to accept payment
+* Finish request for more information section
+* Show a featured University on the banner
+* Allow for admins to modify homepage banner. 
+* Ability to create appointments with Universities. 
 ## Mitch Martin
 * 
 ### Done in meeting
