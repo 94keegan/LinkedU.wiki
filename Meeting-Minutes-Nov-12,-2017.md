@@ -10,7 +10,7 @@
 * Password reset
 * Fix footer
 ## Jason McIntire
-* 
+* Creating student/university profiles as part of apply for admission use case
 ## Zack Allison
 * 
 ## Mitch Martin
