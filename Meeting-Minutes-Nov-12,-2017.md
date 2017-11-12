@@ -7,8 +7,9 @@
 ## Keegan Sutherland
 * Sign-Up change names fields to university name when type is university
 * Contact page
-* Password reset
+* Password reset (Email & SMS)
 * Fix footer
+* Verify all page UIs match
 ## Jason McIntire
 * Creating student/university profiles as part of apply for admission use case
 ## Zack Allison
