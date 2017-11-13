@@ -5,7 +5,8 @@
 * Jason
 
 ## Keegan Sutherland
-* Sign-Up change names fields to university name when type is university (jQuery UI auto-complete)/Add type
+* Sign-Up change names fields to university name when type is university (jQuery UI auto-complete)
+* Add "type" to Users.sql
 * Contact page
 * Password reset (Email & SMS)
 * Fix footer
