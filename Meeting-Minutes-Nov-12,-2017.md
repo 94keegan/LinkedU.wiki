@@ -5,7 +5,7 @@
 * Jason
 
 ## Keegan Sutherland
-* Sign-Up change names fields to university name when type is university
+* Sign-Up change names fields to university name when type is university(Bootstrap tab auto-complete)/Add type
 * Contact page
 * Password reset (Email & SMS)
 * Fix footer
