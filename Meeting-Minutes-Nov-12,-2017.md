@@ -3,6 +3,7 @@
 * Keegan
 * Zack
 * Jason
+* Mitch
 
 ## Keegan Sutherland
 * Sign-Up change names fields to university name when type is university (jQuery UI auto-complete)
