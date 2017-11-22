@@ -25,3 +25,7 @@
 ## Student Files table
 
 [student_files.sql](https://github.com/94keegan/LinkedU/blob/master/student_files.sql)
+
+## Reset Password table
+
+[reset_password.sql](https://github.com/94keegan/LinkedU/blob/master/reset_password.sql)
