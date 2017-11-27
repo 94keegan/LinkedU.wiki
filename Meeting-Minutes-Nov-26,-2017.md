@@ -3,21 +3,18 @@
 * Keegan
 * Zack
 * Jason
-* Mitch
 
 ## Keegan Sutherland
 * Password reset (SMS)
 * Verify all page UIs match
 ## Jason McIntire
-
+* Search for Students
+* Create University Profile
+* Apply for Admission
+* Upload Materials
 ## Zack Allison
 * Allow for admins to modify homepage banner. 
-* Ability to create appointments with Universities. 
-## Mitch Martin
-* View Detailed Posting (of a student/university)
-* Compare Postings (of students/universities)
-* Update Posting (student/university)
-* Unsubscribe from Mailing (student/university)
+* Ability to create appointments with Universities.
 
 ### Done in meeting
 * Showed off current progress on use cases
