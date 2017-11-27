@@ -7,6 +7,7 @@
 ## Keegan Sutherland
 * Password reset (SMS)
 * Verify all page UIs match
+* Add content to Default page
 ## Jason McIntire
 * Search for Students
 * Create University Profile
