@@ -1,4 +1,4 @@
-# Next Meeting Dec ?, 2017
+# Next Meeting Dec 2, 2017
 ## Attendees
 * Keegan
 * Zack
@@ -21,4 +21,5 @@
 
 ### Done in meeting
 * Showed off current progress on use cases
+* Prep for prototype presentation
 * Assign use cases to be completed by next meeting
