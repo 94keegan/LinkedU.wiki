@@ -1,10 +1,10 @@
 ## Assigned Use Cases
 ### Keegan Sutherland
+* Sign-up User
 * Sign-in User
-* Sign up Account
 * Retrieve lost password (must send an email to reset password, etc.)
 * Send SMS (in addition to email, if one chooses to have this option)
-* Bootstrap theme
+* Website design
 * Contact page
 
 ### Zack Allison
@@ -26,7 +26,6 @@
 * Compare Postings (of students/universities)
 * Update Posting (student/university)
 * Unsubscribe from Mailing (student/university)
-* 
 
 ## To Be Assigned
 ### Essential Use Cases
