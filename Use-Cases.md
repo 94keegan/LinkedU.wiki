@@ -20,12 +20,13 @@
 * Create student and university profiles
 * Upload Materials (including image(s) and video(s)) 
 * Show Map of universities (via Web services (e.g., Google Maps))
-
-### Mitch Martin
 * View Detailed Posting (of a student/university)
-* Compare Postings (of students/universities)
 * Update Posting (student/university)
 * Unsubscribe from Mailing (student/university)
+
+### Mitch Martin
+
+* Compare Postings (of students/universities)
 
 ## To Be Assigned
 ### Essential Use Cases
