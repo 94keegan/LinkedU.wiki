@@ -4,8 +4,8 @@
 * Sign-in User
 * Retrieve lost password (must send an email to reset password, etc.)
 * Send SMS (in addition to email, if one chooses to have this option)
-* Website design
 * Contact page
+* Compare Postings (of students/universities)
 
 ### Zack Allison
 * Schedule Appointment (with Email confirmation)
@@ -25,8 +25,6 @@
 * Unsubscribe from Mailing (student/university)
 
 ### Mitch Martin
-
-* Compare Postings (of students/universities)
 
 ## To Be Assigned
 ### Essential Use Cases
