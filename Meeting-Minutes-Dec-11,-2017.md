@@ -1,4 +1,4 @@
-# Next Meeting Dec 10, 2017
+# Next Meeting Dec 11, 2017
 ## Attendees
 * Keegan
 * Zack
