@@ -24,8 +24,6 @@
 * Unsubscribe from Mailing (student/university)
 * User notifications (student/university)
 
-### Mitch Martin
-
 ## To Be Assigned
 ### Essential Use Cases
 
