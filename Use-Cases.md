@@ -22,6 +22,7 @@
 * View Detailed Posting (of a student/university)
 * Update Posting (student/university)
 * Unsubscribe from Mailing (student/university)
+* User notifications (student/university)
 
 ### Mitch Martin
 
