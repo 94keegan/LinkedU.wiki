@@ -14,13 +14,13 @@
 * Payment Method
 
 ### Jason McIntire
-* Search for Students
-* Search for Universities, apply for admission, and promote to student
+* Search for Students, promote to student
+* Search for Universities, apply for admission
+* View Detailed Posting (of a student/university)
+* Update Posting (student/university)
 * Create student and university profiles
 * Upload Materials (including image(s) and video(s)) 
 * Show Map of universities (via Web services (e.g., Google Maps))
-* View Detailed Posting (of a student/university)
-* Update Posting (student/university)
 * Unsubscribe from Mailing (student/university)
 * User notifications (student/university)
 
